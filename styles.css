@@ -38,3 +38,10 @@ footer{background:#292522;color:#fff;padding:30px max(5vw,18px);text-align:cente
 .footer-social a:hover{background:#fff;color:#292522}
 .placeholder-note{font-size:11px!important;color:#bcaea5!important}
 @media(max-width:760px){.head{align-items:flex-start;flex-wrap:wrap}.header-actions{width:100%;justify-content:space-between;gap:10px}.header-note{display:none}.social-nav{width:100%;justify-content:flex-start}.social-nav a{flex:1;justify-content:center;padding:9px 7px}}
+
+/* Botão sempre alinhado na base do card, mesmo quando o produto não tem preço */
+.product{display:flex;flex-direction:column}
+.photo{flex:none}
+.info{display:flex;flex-direction:column;flex:1}
+.price-row{margin-bottom:12px}
+.info .buy{margin-top:auto}

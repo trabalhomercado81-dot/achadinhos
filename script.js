@@ -8,7 +8,7 @@ const products = [
  {name:"Almofada decorativa",category:"Decoração",price:27.90,oldPrice:35.90,discount:"-22%",emoji:"🛋️",image:"",affiliateUrl:"https://shopee.com.br/"},
  {name:"Acessórios práticos para limpeza",category:"Limpeza",price:19.90,oldPrice:27.90,discount:"-29%",emoji:"🧽",image:"",affiliateUrl:"https://shopee.com.br/"},
  // CARD TESTE (Mercado Livre). price, oldPrice e discount são opcionais; buttonText troca o texto do botão.
- {name:"Kit 2 Saco Para Lavar Sapatos Na Máquina De Lavar Prático",category:"Limpeza",emoji:"👟",image:"kit-2-saco-lavar-sapatos.webp",buttonText:"Ver no Mercado Livre ↗",affiliateUrl:"https://www.mercadolivre.com.br/kit-2-saco-para-lavar-sapatos-na-maquina-de-lavar-pratico/up/MLBU3869115439?pdp_filters=item_id%3AMLB6544298816&matt_event_ts=1797284096533&matt_d2id=adaccff3-d928-4001-b03e-658addcd4199&matt_tracing_id=52691d53-64ca-47ec-8334-149340151763"}
+ {name:"Kit 2 Saco Para Lavar Sapatos Na Máquina De Lavar Prático",category:"Limpeza",price:30.00,emoji:"👟",image:"kit-2-saco-lavar-sapatos.webp",buttonText:"Ver no Mercado Livre ↗",affiliateUrl:"https://www.mercadolivre.com.br/kit-2-saco-para-lavar-sapatos-na-maquina-de-lavar-pratico/up/MLBU3869115439?pdp_filters=item_id%3AMLB6544298816&matt_event_ts=1797284096533&matt_d2id=adaccff3-d928-4001-b03e-658addcd4199&matt_tracing_id=52691d53-64ca-47ec-8334-149340151763"}
 ];
 let active="Todos";
 const brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
